@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "type": "single",
+    "category": "基础概念",
+    "difficulty": "easy",
+    "question": "业余无线电爱好者的首要责任是？",
+    "options": [
+      "遵守相关法律法规",
+      "追求设备的高性能",
+      "参与竞赛活动",
+      "扩大通信范围"
+    ],
+    "correctAnswers": [0],
+    "explanation": "业余无线电爱好者必须遵守国家和国际相关法律法规，确保通信活动合法合规。",
+    "createdAt": "2025-12-23T08:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "type": "multiple",
+    "category": "设备操作",
+    "difficulty": "medium",
+    "question": "以下哪些操作可能导致业余电台干扰其他通信？",
+    "options": [
+      "使用超出许可范围的频率",
+      "发射功率超过规定限制",
+      "使用不合适的天线",
+      "在安静时段操作"
+    ],
+    "correctAnswers": [0, 1, 2],
+    "explanation": "超出许可频率、发射功率过高或使用不合适的天线都可能导致干扰，而安静时段操作通常不会造成干扰。",
+    "createdAt": "2025-12-23T08:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "type": "single",
+    "category": "呼号知识",
+    "difficulty": "easy",
+    "question": "中国业余无线电呼号的前缀不包括以下哪项？",
+    "options": [
+      "BA",
+      "BD",
+      "BH",
+      "BC"
+    ],
+    "correctAnswers": [3],
+    "explanation": "中国业余无线电呼号前缀包括BA、BD、BH等，BC不是业余无线电呼号前缀。",
+    "createdAt": "2025-12-23T08:00:00.000Z"
+  }
+]

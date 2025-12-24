@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+out/
+build/
+coverage/
+
+# VS Code generated files
+.vscode/
+*.vsix
+
+# VS Code test folder
+.vscode-test/
+
+# TypeScript
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Built VSIX
+*.vsix
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Webpack
+webpack.config.js.bak
+
+# NPM
+npm-shrinkwrap.json
+package-lock.json
+
+# Editor and IDE specific files
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.nyc_output/
+coverage/
+
+# VS Code specific files not covered above
+**/.vscode/tasks.json
+**/.vscode/launch.json
+**/.vscode/settings.json

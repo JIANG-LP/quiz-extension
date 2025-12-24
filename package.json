@@ -1,0 +1,101 @@
+{
+  "name": "ham-radio-quiz",
+  "displayName": "业余无线电",
+  "description": "A VSCode extension for ham radio practice quizzes with multiple choice questions",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Education",
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:ham-radio-quiz.openQuiz",
+    "onCommand:ham-radio-quiz.manageQuestions",
+    "onCommand:ham-radio-quiz.viewStats",
+    "onView:ham-radio-quiz-questions",
+    "onView:ham-radio-quiz-stats"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+            {
+                "command": "ham-radio-quiz.openQuiz",
+                "title": "Open Ham Radio Quiz",
+                "category": "Ham Radio Quiz"
+            },
+            {
+                "command": "ham-radio-quiz.viewStats",
+                "title": "View Statistics",
+                "category": "Ham Radio Quiz"
+            },
+            {
+                "command": "ham-radio-quiz.resetStats",
+                "title": "Reset Statistics",
+                "category": "Ham Radio Quiz"
+            },
+            {
+                "command": "ham-radio-quiz.viewQuestionDetail",
+                "title": "View Question Detail",
+                "category": "Ham Radio Quiz"
+            }
+        ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "ham-radio-quiz-explorer",
+          "title": "Ham Radio Quiz",
+          "icon": "$(book)"
+        }
+      ]
+    },
+    "views": {
+        "ham-radio-quiz-explorer": [
+            {
+                "id": "ham-radio-quiz-questions",
+                "name": "Questions",
+                "type": "tree"
+            },
+            {
+                "id": "ham-radio-quiz-stats",
+                "name": "Statistics",
+                "type": "tree"
+            }
+        ]
+    },
+    "menus": {
+        "view/item/context": [
+            {
+                "command": "ham-radio-quiz.viewQuestionDetail",
+                "when": "view == ham-radio-quiz-questions && viewItem == question",
+                "group": "navigation@1"
+            }
+        ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "webpack",
+    "watch": "webpack --watch",
+    "package": "webpack --mode production --devtool hidden-source-map",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "npm run compile-tests && npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.107.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.48.1",
+    "eslint": "^9.39.1",
+    "typescript": "^5.9.3",
+    "ts-loader": "^9.5.4",
+    "webpack": "^5.103.0",
+    "webpack-cli": "^6.0.1",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
